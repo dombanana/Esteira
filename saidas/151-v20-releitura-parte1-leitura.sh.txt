@@ -1,0 +1,42 @@
+[nuvem] inicio 2026-11-28 21:15:35 151-v20-releitura-parte1-leitura.sh
+== V1.0 (estadias que valem de hoje em diante)
+V10;eb82c11506;;2026-11-08;2026-12-04;smart;
+V10;6cccce0b5b;;2026-11-11;2026-12-01;hostel;
+V10;537273dd64;;2026-11-18;2026-12-01;teste;
+V10;b891d71ce4;;2026-11-27;2026-11-29;hostel;
+V10;9c6abd7fc2;;2026-11-28;2026-11-29;smart;
+V10;4e358e5147;;2026-11-29;2026-12-01;smart;
+V10;a9cfbf7bf8;;2026-12-01;2026-12-07;smart;
+V10;6da04fe1c5;;2026-12-01;2026-12-07;hostel;
+V10;ca611190c7;;2026-12-02;2026-12-03;smart;
+V10;7e8320c8a6;;2026-12-02;2026-12-06;smart;
+V10;bc364ec835;;2026-12-02;2026-12-07;smart;
+V10;4a6393a2f4;;2026-12-02;2026-12-07;smart;
+V10;1cf31f4752;;2026-12-03;2026-12-06;smart;
+V10;2c2962757d;;2026-12-04;2026-12-07;hostel;
+V10;f9a039e4e5;;2026-12-04;2026-12-07;smart;
+V10;c7ffbb836d;;2026-12-04;2026-12-09;smart;
+V10;042abc9128;;2026-12-05;2026-12-06;hostel;
+V10;d3288dc346;;2026-12-05;2026-12-08;smart;
+V10;9c47b3f897;;2026-12-07;2026-12-09;smart;
+V10;9fb8b5a85c;;2026-12-19;2026-12-21;smart;
+V10;5863f969d1;;2026-12-19;2026-12-22;smart;
+V10;c9b6d30e3a;;2026-12-22;2026-12-27;smart;
+V10;2c51c0d3ae;;2027-02-13;2027-02-16;smart;
+V10;10271732e3;;2027-03-19;2027-03-21;smart;
+
+== 2.0 (calendario da Ipiranga)
+  total  4372
+  -rw-r--r-- dbv11 ipiranga.db
+  -rw-r--r-- dbv11 ipiranga.db-shm
+  -rw-r--r-- dbv11 ipiranga.db-wal
+  -rw-r--r-- dbv11 ipiranga.selo
+  arquivo: /opt/dombanana-v11/dados/ipiranga.db
+  colunas: ['ref', 'origem', 'canal', 'tipo', 'unidade', 'chegada', 'saida', 'estado', 'fonte', 'importada']
+  total 2.0: bloqueio confirmada: 31
+
+== servicos: V1.0 active | 2.0 active | calendario active
+{"anuncios": 19, "mudaram": 0, "falhas_airbnb": [], "alarmes": []}
+{"anuncios": 19, "mudaram": 0, "falhas_airbnb": [], "alarmes": []}
+{"anuncios": 19, "mudaram": 0, "falhas_airbnb": [], "alarmes": []}
+[nuvem] fim 2026-11-28 21:15:39 codigo=0 duracao=4s
